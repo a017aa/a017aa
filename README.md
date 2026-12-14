@@ -1,6 +1,6 @@
 # Hi, I'm Adil Hajiyev 👋
 
-<img align="right" width="180" src="avatar.png" alt="Adil">
+<img align="right" width="180" src="c61b371b1931544240cb9a5d23cd6cdf.jpg" alt="Adil">
 
 Full-stack software engineering student at PeerStack Academy and Azerbaijan Technical university student in Baku, Azerbaijan, studying Mechantronics and Robotics engineering. I build web apps, backend tools, browser extensions, and hands-on hardware/software projects.
 
