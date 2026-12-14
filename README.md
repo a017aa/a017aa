@@ -27,7 +27,7 @@ Full-stack software engineering student at PeerStack Academy and Azerbaijan Tech
 - **[nudge-az](https://nudge-az.vercel.app)**: Web dashboard on Vercel with WhatsApp Business API integration for managing recurring group memberships and payment reminders
 - **[repost-cleaner](https://github.com/a017aa/repost-cleaner)**: Chrome extension that bulk-removes TikTok reposts from a side panel, with a configurable scan limit, pause/resume/stop controls, and paced removals to respect rate limits
 - **[Tetris](https://github.com/a017aa/tetris)**: 2D Tetris game with an arcade front-end in JavaScript and HTML5 Canvas
-- 
+  
 ## Contact
 
  **Location:** Baku, Azerbaijan  
