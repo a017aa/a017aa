@@ -5,7 +5,7 @@
 Studying full-stack software engineering student at PeerStack Academy, also a student at Azerbaijan Technical university studying Mechantronics and Robotics engineering. I build web apps, backend tools, browser extensions, and hands-on hardware/software projects.
 
 - Currently learning Java, alongside systems programming in C, full-stack architecture (Node.js, Express, MongoDB), and Wayland workflows on Arch/CachyOS (`hyprland` / `niri`)
--  Languages: Azerbaijani (native), Turkish (native), English
+-  Languages: Azerbaijani (native), Turkish (native), English (CEFR B2)
 -  Off-screen: hardware tinkering, Android modding, ebikes, and games
 
 ## Tech Stack
