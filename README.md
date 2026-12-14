@@ -1,16 +1,17 @@
-# Hi, I'm Adil Hajiyev 👋
+# Hi, I'm Adil Hajiyev 
 
 <img align="right" width="180" src="c61b371b1931544240cb9a5d23cd6cdf.jpg" alt="Adil">
 
 Full-stack software engineering student at PeerStack Academy and Azerbaijan Technical university student in Baku, Azerbaijan, studying Mechantronics and Robotics engineering. I build web apps, backend tools, browser extensions, and hands-on hardware/software projects.
 
-- 🌱 Currently learning Java, alongside systems programming in C, full-stack architecture (Node.js, Express, MongoDB), and Wayland workflows on Arch/CachyOS (`hyprland` / `niri`)
-- 🌐 Languages: Azerbaijani (native), Turkish (native), English
-- 🔧 Off-screen: hardware tinkering, Android modding, ebikes, and games
+- Currently learning Java, alongside systems programming in C, full-stack architecture (Node.js, Express, MongoDB), and Wayland workflows on Arch/CachyOS (`hyprland` / `niri`)
+-  Languages: Azerbaijani (native), Turkish (native), English
+-  Off-screen: hardware tinkering, Android modding, ebikes, and games
 
 ## Tech Stack
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
@@ -25,10 +26,10 @@ Full-stack software engineering student at PeerStack Academy and Azerbaijan Tech
 
 - **[nudge-az](https://nudge-az.vercel.app)**: Web dashboard on Vercel with WhatsApp Business API integration for managing recurring group memberships and payment reminders
 - **[repost-cleaner](https://github.com/a017aa/repost-cleaner)**: Chrome extension that bulk-removes TikTok reposts from a side panel, with a configurable scan limit, pause/resume/stop controls, and paced removals to respect rate limits
-- **[Tetris](https://github.com/a017aa/canvas-tetris)**: 2D Tetris game with an arcade front-end in JavaScript and HTML5 Canvas
+- **[Tetris](https://github.com/a017aa/tetris)**: 2D Tetris game with an arcade front-end in JavaScript and HTML5 Canvas
 - 
 ## Contact
 
-📍 **Location:** Baku, Azerbaijan  
-🌐 **Website:** [https://ahjyv.dev](https://ahjyv.dev)  
-💻 **Telegram:** [https://t.me/a0017aa](https://t.me/a0017aa)
+ **Location:** Baku, Azerbaijan  
+ **Website:** [https://ahjyv.dev](https://ahjyv.dev)  
+ **Telegram:** [https://t.me/a0017aa](https://t.me/a0017aa)
