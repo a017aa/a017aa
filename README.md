@@ -2,7 +2,7 @@
 
 <img align="right" width="180" src="c61b371b1931544240cb9a5d23cd6cdf.jpg" alt="Adil">
 
-Full-stack software engineering student at PeerStack Academy and Azerbaijan Technical university student in Baku, Azerbaijan, studying Mechantronics and Robotics engineering. I build web apps, backend tools, browser extensions, and hands-on hardware/software projects.
+Studying full-stack software engineering student at PeerStack Academy, also a student at Azerbaijan Technical university studying Mechantronics and Robotics engineering. I build web apps, backend tools, browser extensions, and hands-on hardware/software projects.
 
 - Currently learning Java, alongside systems programming in C, full-stack architecture (Node.js, Express, MongoDB), and Wayland workflows on Arch/CachyOS (`hyprland` / `niri`)
 -  Languages: Azerbaijani (native), Turkish (native), English
